@@ -8,7 +8,7 @@ I write about that work on [LinkedIn](https://www.linkedin.com/in/kevin-yy/) eve
 
 - 🧮 **Analytics engineering & AI agents:** working demos that go with my articles and episodes, built on synthetic data.
   - [dbt-reconcile](https://github.com/Kevin-yyuan/dbt-reconcile): dbt tests that catch the fact-table bugs that pass every other test, a runnable demo of each bug from the show, and an agent skill that runs the grain review and drafts the PR comment.
-  - [dbt-agent-skills](https://github.com/Kevin-yyuan/dbt-agent-skills): agent skills for analytics engineers. First up, `dbt-document`: it drafts model and column descriptions, states the grain, and asks instead of guessing.
+  - [dbt-grain-skills](https://github.com/Kevin-yyuan/dbt-grain-skills): agent skills for analytics engineers that start from the grain. First up, `dbt-document`: it drafts model and column descriptions for review, states the grain, and asks instead of guessing.
 - 📊 **Analytics apps with live demos:**
   [Project Lighthouse](https://github.com/Kevin-yyuan/project_lighthouse) ([demo](https://project-lighthouse-ruby.vercel.app/)) ·
   [Shipping route map](https://github.com/Kevin-yyuan/shipping_route_map) ([demo](https://shipping-route-map.vercel.app/)) ·
